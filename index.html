@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UvaDestiny - Smart Karnataka Travel Discovery Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Smart Karnataka Travel Discovery Platform</h1>
+            <p class="hero-description">
+                Explore the beauty of Karnataka - from pristine beaches to majestic mountains, 
+                historic temples to modern cafes. Your perfect Karnataka experience awaits.
+            </p>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <h2 class="section-title">Where do you want to explore?</h2>
+            
+            <!-- District Search -->
+            <div class="search-box">
+                <label for="districtSelect">Select a Karnataka District:</label>
+                <select id="districtSelect" class="district-dropdown">
+                    <option value="">-- Choose a District --</option>
+                    <option value="Bagalkot">Bagalkot</option>
+                    <option value="Ballari">Ballari (Bellary)</option>
+                    <option value="Belagavi">Belagavi (Belgaum)</option>
+                    <option value="Bengaluru Rural">Bengaluru Rural</option>
+                    <option value="Bengaluru Urban">Bengaluru Urban</option>
+                    <option value="Bidar">Bidar</option>
+                    <option value="Chamarajanagar">Chamarajanagar</option>
+                    <option value="Chikballapur">Chikballapur</option>
+                    <option value="Chikkamagaluru">Chikkamagaluru (Chikmagalur)</option>
+                    <option value="Chitradurga">Chitradurga</option>
+                    <option value="Dakshina Kannada">Dakshina Kannada</option>
+                    <option value="Davanagere">Davanagere</option>
+                    <option value="Dharwad">Dharwad</option>
+                    <option value="Gadag">Gadag</option>
+                    <option value="Hassan">Hassan</option>
+                    <option value="Haveri">Haveri</option>
+                    <option value="Kalaburagi">Kalaburagi (Gulbarga)</option>
+                    <option value="Kodagu">Kodagu (Coorg)</option>
+                    <option value="Kolar">Kolar</option>
+                    <option value="Koppal">Koppal</option>
+                    <option value="Mandya">Mandya</option>
+                    <option value="Mysuru">Mysuru (Mysore)</option>
+                    <option value="Raichur">Raichur</option>
+                    <option value="Ramanagara">Ramanagara</option>
+                    <option value="Shivamogga">Shivamogga (Shimoga)</option>
+                    <option value="Tumakuru">Tumakuru (Tumkur)</option>
+                    <option value="Udupi">Udupi</option>
+                    <option value="Uttara Kannada">Uttara Kannada (Karwar)</option>
+                    <option value="Vijayapura">Vijayapura (Bijapur)</option>
+                    <option value="Yadgir">Yadgir</option>
+                    <option value="Vijayanagara">Vijayanagara</option>
+                </select>
+            </div>
+
+            <!-- Category Buttons -->
+            <div class="category-buttons">
+                <button class="category-btn" onclick="searchCategory('trips')">
+                    <span class="btn-icon">🏝️</span>
+                    <span class="btn-text">Trips & Vacations</span>
+                </button>
+                
+                <button class="category-btn" onclick="searchCategory('cafes')">
+                    <span class="btn-icon">☕</span>
+                    <span class="btn-text">Cafes</span>
+                </button>
+                
+                <button class="category-btn" onclick="searchCategory('restaurants')">
+                    <span class="btn-icon">🍽️</span>
+                    <span class="btn-text">Restaurants</span>
+                </button>
+                
+                <button class="category-btn" onclick="searchCategory('photoshoots')">
+                    <span class="btn-icon">📸</span>
+                    <span class="btn-text">Photoshoots</span>
+                </button>
+            </div>
+
+            <!-- District Only Search Button -->
+            <button class="explore-btn" onclick="exploreDistrict()">
+                Explore Selected District
+            </button>
+        </div>
+    </section>
+
+    <!-- Karnataka Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Explore Karnataka</h2>
+            <div class="map-container">
+                <img 
+                    src="assets/images/karnataka-map.jpg" 
+                    alt="Karnataka Map" 
+                    class="karnataka-map"
+                    onclick="openKarnatakaTourism()"
+                >
+                <p class="map-caption">Click on the map to explore Karnataka Tourism</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading Overlay (Hidden by default) -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <p class="loading-text">Fetching destination insights...</p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
